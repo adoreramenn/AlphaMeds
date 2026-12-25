@@ -41,7 +41,7 @@ SPT 5.0 only. it will NOT work on 4.x, don't even try.
 * **Instant magazine loading** / **Instant magazine unloading**
 
 ## what's broken
-instant mags do NOT work in 1.1.0 and 1.2.0. 1.2.1 does it a completely different way, but i haven't properly confirmed it in a raid yet, so good luck!
+instant mags do NOT work in 1.1.0 and 1.2.0. 1.2.1 does it a completely different way, so use that one.
 
 <details>
 <summary>building it yourself</summary>
