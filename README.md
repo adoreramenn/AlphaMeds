@@ -50,3 +50,5 @@ you need the .NET 10 SDK, and an SPT install that's been launched at least once.
 
 `dotnet build -c Release -p:SPTPath=<your SPT folder>`
 </details>
+
+copyright (C) 2026 adoreramenn. [GPL-3.0](LICENSE), so do what you want with it, but if you share your version, share the code too.
