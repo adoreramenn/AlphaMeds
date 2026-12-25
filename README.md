@@ -2,7 +2,7 @@
 # DISCLAIMER: this is a vibecoded slop tarkov mod
 expect bugs, and expect me to have no fucking clue what's going on if you report one.
 
-# Why the fuck did you make this?
+# why?
 because healing in the tarkov alpha was better. you clicked a med, a bar filled up, you were healed.
 now your guy has to put his gun away and act out an entire episode of house on themselves while someone is shooting at them.
 
